@@ -5,6 +5,7 @@ return {
   opts = {
     -- Configure core features of AstroNvim
     features = {
+      autoformat = false,
       large_buf = { size = 1024 * 256, lines = 10000 }, -- set global limits for large files for disabling features like treesitter
       autopairs = true, -- enable autopairs at start
       cmp = true, -- enable completion at start
@@ -30,6 +31,7 @@ return {
         -- configure global vim variables (vim.g)
         -- NOTE: `mapleader` and `maplocalleader` must be set in the AstroNvim opts or before `lazy.setup`
         -- This can be found in the `lua/lazy_setup.lua` file
+        autoformat_enabled = false,
       },
     },
     -- NOTE: keycodes follow the casing in the vimdocs. For example, `<Leader>` must be capitalized
